@@ -7,6 +7,7 @@ updatedDate: 28 November 2026
 pinned: false
 ---
 
+An exploration of HRT mereology.
 
 ## Estroduction
 
@@ -23,6 +24,7 @@ Meet Cadence. Cadence will be our thought experiment test subject, although what
 HRT is a slow process, one of which the effects will usually take decades to fully settle, but even more importantly&nbsp;: it is a gradual one. Cadence's chest will not instantly pop out the very second she takes her first pill/patch/injection. Instead, her cells will slowly renew, her tissue structure and density will change, and growth will happen overtime, plank by plank.
 
 We now consider multiple approaches, multiple ways of change, and argue that none of them actually show consistency with observed application in our own real world.
+
 ### Repression as a true ally
 One possibility, and a surprisingly gender-affirming one, is that it has always been illegal for Cadence to bare her chest, for she always was a woman. Now, obviously this poses serious continuity problems, as it would mean that she was able to go about the first half of her life behaving against the law without a single repercussion. And, as one could argue illegality mostly comes to being through its applications, Cadence being permitted to go topless when she lived as a man would imply it wasn't actually illegal, thus showing contradiction.
 
