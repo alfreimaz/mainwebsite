@@ -154,3 +154,9 @@
 .tikz-diagram svg text {
   fill: currentColor !important;
 }
+
+/* Justify text on the homepage and blog posts */
+.prose p {
+  text-align: justify;
+  text-justify: inter-word;
+}
