@@ -7,7 +7,7 @@ updatedDate: 28 November 2026
 pinned: false
 ---
 
-An exploration of HRT mereology.
+an exploration of HRT mereology.
 
 ## Estroduction
 
