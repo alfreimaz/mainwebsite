@@ -18,8 +18,8 @@
 	syntax: "<color>";
 	inherits: true;
 	/*initial-value: oklch(98.48% 0 0);*/
-  /*initial-value: oklch(0.9412 0.0192 64)*/
-  initial-value: oklch(0.9518 0.0292 59.08)
+  initial-value: oklch(0.9412 0.0192 64)
+  /*initial-value: oklch(0.9518 0.0292 59.08)*/
 }
 @property --color-global-text {
 	syntax: "<color>";
@@ -75,7 +75,7 @@
 
 		&[data-theme="dark"] {
 			color-scheme: dark;
-			--color-global-bg: oklch(0.2072 0.0488 59.08);
+			--color-global-bg: oklch(23.64% 0.0045 248);
 			--color-global-text: oklch(83.54% 0 264);
 			--color-muted: oklch(70.7% 0.022 261.325);
 			--color-link: oklch(55.27% 0.195 19.06);
