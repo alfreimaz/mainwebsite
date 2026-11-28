@@ -54,7 +54,7 @@
 
 /* you could refactor below to use light-dark(), depending on your target audience */
 @theme {
-	--color-global-bg: oklch(0.9518 0.0292 59.08);
+	--color-global-bg: oklch(0.9412 0.0192 64);
 	--color-global-text: oklch(26.99% 0.0096 235.05);
 	--color-muted: oklch(44.6% 0.03 256.802);
 	--color-link: oklch(70.91% 0.1415 163.7);
