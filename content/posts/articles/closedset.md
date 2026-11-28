@@ -7,7 +7,7 @@ updatedDate: 21 September 2026
 pinned: false
 ---
 
-Set theory for the gays.
+set theory for the gays.
 
 ## Queen-troduction
 Honestly, what would you say is more obscure&nbsp;? Set theory or queer theory&nbsp;? In an attempt to turn two minuses into a plus (because same-sign operations are perfectly well-defined), I will attempt to use both Russel's paradox and its answers, as well as modern understandings of gender and sexuality, to explain one another.
