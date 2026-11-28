@@ -28,7 +28,7 @@ obviously must communicate it to the audience to make a compelling show,
 thus avoiding entre-soi, they must also, even more crucially,
 communicate it amongst themselves. This, more often than not, results in
 misunderstandings and multiple interpretations of a same scene,
-misunderstandings that the audience loves, as a peak behind the curtain
+misunderstandings that the audience loves, as a peek behind the curtain
 of a performer's mind, because the audience assumes what should have
 happened. They "know" the performer misremembered a character's name.
 They "know" that what has been set up will come back later in the
