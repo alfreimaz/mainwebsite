@@ -6,10 +6,13 @@ tags: ["english", "logic", "philosophy","social","opinion","politics","essay"]
 updatedDate: 28 November 2026
 pinned: false
 ---
+:::note
+Published in the Illogician, 2026i.
+:::
 
-*Published in the Illogician, 2026i.*
-
-*Note&nbsp;: for the published version of this article was accidentally its first draft, what follows may slightly differ from the printed text.*
+:::important
+For the published version of this article was accidentally its first draft, what follows may slightly differ from the printed text.
+:::
 
 ## Debates as logic, an introduction
 
