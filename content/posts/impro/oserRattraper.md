@@ -7,7 +7,9 @@ updatedDate: 22 August 2026
 pinned: false
 ---
 
-*Entraînement d'improvisation théâtrale donné au sein de la Boutûre (oui, avec le circonflexe).*
+:::note
+Entraînement d'improvisation théâtrale donné au sein de la Boutûre (oui, avec le circonflexe).
+:::
 
 **Objectif**&nbsp;: aider à oser faire des propositions plus complexes et dédramatiser les erreurs en montrant comment les autres peuvent les légitimer/leur donner du sens.  
 
