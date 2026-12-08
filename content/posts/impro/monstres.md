@@ -7,7 +7,9 @@ updatedDate: 22 August 2026
 pinned: false
 ---
 
-*Entraînement d'improvisation théâtrale donné au sein de la Boutûre (oui, avec le circonflexe).*
+:::note
+Entraînement d'improvisation théâtrale donné au sein de la Boutûre (oui, avec le circonflexe).
+:::
 
 **Objectif** : entraîner un jeu plus physique et une scénographie/occupation de la scène plus poussée par le biais du jeu du monstre 
 
