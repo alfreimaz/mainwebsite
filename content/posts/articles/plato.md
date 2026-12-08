@@ -7,7 +7,9 @@ updatedDate: 23 August 2026
 pinned: false
 ---
 
-*Voici le tout premier essai que j'ai eu à écrire. Point 0 de l'écriture, pour référence.*
+:::note
+Voici le tout premier essai que j'ai eu à écrire. Point 0 de l'écriture, pour référence.
+:::
 
 ## Problématique et ressources
 
