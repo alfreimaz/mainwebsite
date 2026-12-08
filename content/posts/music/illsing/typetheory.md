@@ -7,7 +7,9 @@ updatedDate: 29 August 2026
 pinned: false
 ---
 
-*Published in the Illogician, 2026ii.*
+:::note
+Published in the Illogician, 2026ii.
+:::
 
 ![sheetmusic](./sheetmusic.png)
 
