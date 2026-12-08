@@ -3,7 +3,7 @@ title: "The tits of Theseus"
 description: "Queer mereology article"
 publishDate: "28 Nov 2026"
 tags: ["english", "logic","philosophy","social","queer","essay","politics"]
-updatedDate: 28 November 2026
+updatedDate: 08 December 2026
 pinned: false
 ---
 
@@ -35,7 +35,7 @@ The opposite of that, and sadly a belief common to many transphobes, is that Cad
 Many people instead argue that Theseus' ship slowly turns into a new ship overtime, with gradual changes to its identity, assuming a more "percentage-based" approach to the self. This however does not fare well with our legal concerns. There is no such thing as being "90\% legal and 10\% illegal" (or any other distribution for that matter). The legal system fundamentally works on a "yes/no" basis, one where you are sentenced or you are not. It is true that there are different magnitudes in the sentences, but the first leap from legality to illegality, even with the smallest punishment imaginable, is still a large ontological shift, a pivot point if you will. As such, we will deem the gradual view incompatible with our scenario.
 
 ### She's a brand new ship
-And speaking of pivot points, the last possibility for us to consider is, therefore, that there is a specific moment acting as a bascule between legality and illegality. Some people argue that Theseus' ship becomes another the very moment you go beyond a certain threshold, quite often that being the halfway mark, where there is less left of the old boat than there are new pieces added to restore it, or that of the very first plank added, or when the last original one is removed. Of course, however, there is no halfway point between being a man and being a woman. As such, we must consider a few different candidates for our measurements[^4]&nbsp;:
+And speaking of pivot points, the last possibility for us to consider is, therefore, that there is a specific moment acting as a bascule between legality and illegality. Some people argue that Theseus' ship becomes another the very moment you go beyond a certain threshold, quite often that being the halfway mark, where there is less left of the old boat than there are new pieces added to restore it, or that of the very first plank added, or when the last original one is removed. Of course, however, in a binary system forbidding overlap, there is no halfway point between being a man and being a woman. As such, we must consider a few different candidates for our measurements[^4]&nbsp;:
 
 #### Only with great big powers come responsabilities
 A first possibility is that Cadence's chest size is the defining criterion. There would be a cup size beyond which illegality would ensue. However, plenty cis women have very little breast size, if sometimes any. Yet they can be perceived as feminine, and thus not exempted from the law. But if legality relies on chest size, of which the threshold could be higher than their own measurements, then we run into a contradiction, as they should never be fined in the first place.
