@@ -7,7 +7,9 @@ updatedDate: 19 October 2026
 pinned: false
 ---
 
-*Entraînement d'improvisation théâtrale préparé pour la Boutûre (oui, avec le circonflexe).*
+:::note
+Entraînement d'improvisation théâtrale préparé pour la Boutûre (oui, avec le circonflexe).
+:::
 
 **Objectif** : habituer les joueureuxses au chaos, au multitasking et à l’écoute prononcée.
 
